@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "results": [
+    {
+      "id": "MP01-A",
+      "version": "1.0.0",
+      "title": "Failure of eventual full-window Pick positivity in a hard-cutoff IPT-DMFT dimer",
+      "topic": ["mathematical physics", "IPT-DMFT", "Matsubara truncation", "Nevanlinna-Pick interpolation"],
+      "record_date": "2026-12-29",
+      "reference": "https://arxiv.org/abs/2505.21287v1",
+      "reference_location": "Definition 2.3 and Remark 5.1",
+      "scope": "Fixed positive parameters, real particle-hole-symmetric sector, all m = N_omega+1 >= 10^12. The whole-matrix eventual-positivity interpretation only.",
+      "toolchain": "Coq 8.20.1 and standard library",
+      "theorems": ["Main.dimer_obstruction", "Main.not_eventually_interpolable"],
+      "entry": "results/MP01-A/README.md",
+      "source": "results/MP01-A/proof/Main.v",
+      "replay": "python3 results/MP01-A/verify.py"
+    }
+  ]
+}
+
